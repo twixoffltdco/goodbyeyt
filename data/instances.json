@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-12T17:54:00.430Z",
+  "updatedAt": "2026-12-13T17:14:09.431Z",
   "piped": [
     {
       "url": "https://piped.video/api",
-      "latency": 196
+      "latency": 162
     },
     {
       "url": "https://api.piped.projectsegfau.lt",
-      "latency": 704
+      "latency": 538
     },
     {
       "url": "https://api.piped.private.coffee",
-      "latency": 1377
+      "latency": 1164
     }
   ],
   "invidious": [
     {
       "url": "https://yt.chocolatemoo53.com",
-      "latency": 154
+      "latency": 169
     },
     {
       "url": "https://yewtu.be",
-      "latency": 490
+      "latency": 733
     },
     {
       "url": "https://invidious.tiekoetter.com",
-      "latency": 1280
+      "latency": 1255
     }
   ],
   "cobalt": [],
